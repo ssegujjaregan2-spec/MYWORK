@@ -1,0 +1,92 @@
+
+
+body{
+    background-image: url(xx.jpeg);
+    background-image: center;
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+    background-repeat: no-repeat;
+}
+
+.divmain{
+    display: flex;
+    justify-content: space-around;
+    padding: 30px 20px 20px;
+
+
+}
+
+.divfirst{
+    flex-basis: 25%;
+    border: solid;
+    background-color: white;
+    border-radius: 25px;
+    text-align: center;
+
+}
+
+.divsecond{
+    flex-basis: 25%;
+    border: solid;
+    background-color: white;
+    border-radius: 25px;
+    text-align: center;
+    
+}
+
+.divthird{
+    flex-basis: 25%;
+    border: solid;
+    background-color: white;
+    border-radius: 25px;
+    text-align: center;
+    
+}
+
+.divinnerfirst{
+    display: flex;
+    flex-basis: 25%;
+    border: solid ;
+    background-color: crimson;
+    border-radius: 20px;
+
+
+}
+
+.divinnersecond{
+    display: flex;
+    flex-basis: 25%;
+    border: solid;
+    background-color: orangered;
+    border-radius: 20px;
+}
+
+.divinnerthird{
+    display: flex;
+    flex-basis: 25%;
+    border: solid;
+    background-color: green;
+    border-radius: 20px;
+}
+
+.divviews1{
+    border: solid 0.5px;
+    flex-basis: 50%;
+}
+
+.divviews2{
+    border:solid 0.5px;
+    flex-basis: 50%;
+}
+
+.divviews3{
+    border:solid 0.5px;
+    flex-basis: 50%;
+}
+
+
+
+
+
+
